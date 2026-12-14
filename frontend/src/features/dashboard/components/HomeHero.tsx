@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 
 export function HomeHero() {
   return (
-    <section className="bg-creme px-4 py-16 sm:py-24 dark:bg-slate-900">
+    <section className="px-4 py-16 sm:py-24">
       <div className="mx-auto flex w-full max-w-[1360px] items-start gap-10">
         <img
           src="/images/accueil/verres-vin.webp"

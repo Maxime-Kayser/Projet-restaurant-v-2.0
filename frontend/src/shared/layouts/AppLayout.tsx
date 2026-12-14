@@ -10,16 +10,17 @@ import { cn } from '@/shared/lib/cn'
 
 export function AppLayout() {
   const location = useLocation()
-  const withIvy = isIvyPath(location.pathname)
+  // Le lierre est sur toutes les pages ; les pages de contenu gardent en plus une marge pour ne pas le recouvrir.
+  const withIvyMargin = isIvyPath(location.pathname)
 
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-creme text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-      {withIvy && <IvyDecoration />}
+    <div className="relative isolate min-h-screen overflow-x-hidden bg-creme text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <IvyDecoration />
       <SiteHeader />
 
       <AppErrorBoundary>
         <Suspense fallback={<PageLoader />}>
-          <div key={location.pathname} className={cn('animate-fade-in', withIvy && 'xl:px-56')}>
+          <div key={location.pathname} className={cn('animate-fade-in', withIvyMargin && 'xl:px-56')}>
             <Outlet />
           </div>
         </Suspense>

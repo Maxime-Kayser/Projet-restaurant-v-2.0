@@ -41,6 +41,14 @@ describe('AppLayout', () => {
     expect(screen.getByRole('button', { name: 'Remonter en haut' })).toBeInTheDocument()
   })
 
+  it('happy : affiche le lierre sur toutes les pages, accueil compris', () => {
+    const { container } = renderLayout(<p>Page d'accueil</p>)
+
+    const sources = [...container.querySelectorAll('img')].map((image) => image.getAttribute('src'))
+    expect(sources.filter((source) => source === '/decor/lierre-rouge.png')).toHaveLength(2)
+    expect(sources.filter((source) => source === '/decor/lierre-rouge-sombre.png')).toHaveLength(2)
+  })
+
   it('death : affiche un message d\'erreur si la page plante, sans casser l\'en-tête', () => {
     vi.spyOn(console, 'error').mockImplementation(() => {})
     renderLayout(<Broken />)
