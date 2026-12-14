@@ -1,5 +1,5 @@
 import { useSearchParams } from 'react-router-dom'
-import { Breadcrumbs, Skeleton } from '@/shared'
+import { Skeleton } from '@/shared'
 import { Pagination } from '@/shared/components/Pagination'
 import { useAuthStore } from '@/features/auth/auth-store'
 import { useReviews, reviewsPageSize } from '@/features/reviews/hooks/useReviews'
@@ -20,7 +20,6 @@ export function ReviewsPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <Breadcrumbs items={[{ label: 'Avis' }]} />
       <h1 className="text-2xl font-bold">Avis des clients</h1>
 
       {reviews.isPending && <Skeleton variant="text" />}

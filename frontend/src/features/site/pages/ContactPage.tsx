@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { Breadcrumbs } from '@/shared/components/Breadcrumbs'
 
 const hours = [
   { days: 'Lundi au samedi', time: '11 h 30 – 23 h' },
@@ -30,8 +29,6 @@ const questions = [
 export function ContactPage() {
   return (
     <main className="mx-auto flex w-full max-w-4xl flex-col gap-10 p-4">
-      <Breadcrumbs items={[{ label: 'Nous contacter' }]} />
-
       <header className="flex flex-col gap-4">
         <h1 className="text-3xl font-bold leading-tight sm:text-4xl">Passez nous voir</h1>
         <p className="text-lg text-slate-600 dark:text-slate-300">

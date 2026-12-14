@@ -12,6 +12,18 @@
     color: #2a2a24;
   }
 
+  /* Mode sombre des maquettes : fond bleu nuit, textes crème */
+  html.dark body {
+    background-color: #0f1b2d;
+    color: #f3ebe2;
+  }
+
+  html.dark h1 {
+    font-family: var(--font-gothique);
+    font-weight: 400;
+    color: #f3ebe2;
+  }
+
   html:not(.dark) h1 {
     font-family: var(--font-gothique);
     font-weight: 400;
@@ -43,4 +55,22 @@
   .animate-fade-in {
     animation: none;
   }
+}
+
+/*
+ * Palette bleu nuit des maquettes sombres.
+ * Les classes dark:bg-slate-*, dark:border-slate-* et dark:text-slate-* déjà présentes
+ * prennent ces teintes sans changer chaque composant.
+ */
+.dark {
+  --color-slate-950: #0f1b2d;
+  --color-slate-900: #17263d;
+  --color-slate-800: #1f3050;
+  --color-slate-700: #2f4263;
+  --color-slate-600: #3e5478;
+  --color-slate-500: #8593a8;
+  --color-slate-400: #aeb9cc;
+  --color-slate-300: #c7d0de;
+  --color-slate-200: #dfe6f0;
+  --color-slate-100: #f3ebe2;
 }

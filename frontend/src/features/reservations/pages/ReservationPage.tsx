@@ -1,6 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom'
 import { cn } from '@/shared/lib/cn'
-import { Breadcrumbs } from '@/shared'
 
 const reservationLinks = [
   { label: 'Nouvelle réservation', to: '/reserver' },
@@ -10,7 +9,6 @@ const reservationLinks = [
 export function ReservationPage() {
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-col gap-6 p-4">
-      <Breadcrumbs items={[{ label: 'Réserver' }]} />
       <h1 className="text-2xl font-bold">Réserver</h1>
 
       <nav aria-label="Sections de la réservation" className="border-b border-slate-200 dark:border-slate-700">

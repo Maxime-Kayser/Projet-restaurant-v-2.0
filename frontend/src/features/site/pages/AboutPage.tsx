@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { Breadcrumbs } from '@/shared/components/Breadcrumbs'
 
 const values = [
   "Le produit d'abord : nos viandes, nos légumes et nos vins viennent des producteurs du Bas-Rhin.",
@@ -28,8 +27,6 @@ const team = [
 export function AboutPage() {
   return (
     <main className="mx-auto flex w-full max-w-4xl flex-col gap-10 p-4">
-      <Breadcrumbs items={[{ label: 'À propos' }]} />
-
       <header className="flex flex-col gap-4">
         <span className="text-sm font-semibold uppercase text-bordeaux dark:text-amber-400">Depuis 1923</span>
         <h1 className="text-3xl font-bold leading-tight sm:text-4xl">La Winstub du Tanneur, depuis 1923</h1>
