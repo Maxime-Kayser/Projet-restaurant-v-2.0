@@ -128,4 +128,4 @@ Le dépôt contient aussi un script de retour arrière (`rollback.sh`), la sauve
 
 ## Auteur
 
-**Maxime Kayser**, développeur full-stack TypeScript · [LinkedIn](https://www.linkedin.com/in/maxime-kayser-a27272453/) · [GitHub](https://github.com/Maxime-Kayser)
+**Maxime Kayser**, développeur full-stack TypeScript · [LinkedIn](https://www.linkedin.com/in/maxime-kayser/) · [GitHub](https://github.com/Maxime-Kayser)
