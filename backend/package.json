@@ -2,7 +2,7 @@
   "name": "restaurant",
   "version": "2.0.0",
   "private": true,
-  "description": "CinéClub — monorepo Nx d'exemple : DDD + Clean Architecture (Bootcode, semaines 17 à 20)",
+  "description": "La Winstub du Tanneur — API de réservation et de gestion du restaurant (monorepo Nx, DDD, Clean Architecture)",
   "scripts": {
     "start": "ts-node -T -r tsconfig-paths/register apps/api/src/main.ts",
     "start:postgres": "node --env-file=.env -r ts-node/register/transpile-only -r tsconfig-paths/register apps/api/src/main.ts",

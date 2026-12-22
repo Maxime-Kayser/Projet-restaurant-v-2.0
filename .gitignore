@@ -7,3 +7,4 @@ dist
 *.pem
 deploy_key*
 secrets/
+*:Zone.Identifier
