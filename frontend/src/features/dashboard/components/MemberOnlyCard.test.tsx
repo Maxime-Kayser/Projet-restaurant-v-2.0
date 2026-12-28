@@ -10,11 +10,16 @@ describe('MemberOnlyCard', () => {
     expect(screen.getByRole('heading', { name: 'Ma table' })).toBeInTheDocument()
   })
 
-  it('happy : invite à se connecter avec un lien vers la page de connexion', () => {
+  it('happy : invite à se connecter par une simple phrase', () => {
     renderWithProviders(<MemberOnlyCard title="Ma table" />)
 
-    expect(screen.getByText('Connectez-vous pour voir cette information.')).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: 'Se connecter' })).toHaveAttribute('href', '/login')
+    expect(screen.getByText('Veuillez vous connecter')).toBeInTheDocument()
+  })
+
+  it('death : ne propose aucun lien de redirection', () => {
+    renderWithProviders(<MemberOnlyCard title="Ma table" />)
+
+    expect(screen.queryByRole('link')).not.toBeInTheDocument()
   })
 
   it('death : ne propose pas de lien d\'inscription', () => {
