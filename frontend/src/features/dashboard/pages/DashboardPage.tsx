@@ -31,7 +31,7 @@ export function DashboardPage() {
               <button
                 type="button"
                 onClick={() => logout.mutate()}
-                className="flex items-center gap-2 rounded-none bg-bordeaux px-4 py-2 font-medium text-white transition-colors hover:bg-vigne dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+                className="flex items-center gap-2 rounded-none bg-bordeaux px-4 py-2 font-medium text-white transition-colors hover:bg-vigne dark:bg-vigne dark:text-white dark:hover:bg-[#3d6249]"
               >
                 <LogOut size={18} aria-hidden="true" />
                 Se déconnecter
@@ -39,7 +39,7 @@ export function DashboardPage() {
             ) : (
               <Link
                 to="/login"
-                className="flex items-center gap-2 rounded-none bg-bordeaux px-4 py-2 font-medium text-white transition-colors hover:bg-vigne dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+                className="flex items-center gap-2 rounded-none bg-bordeaux px-4 py-2 font-medium text-white transition-colors hover:bg-vigne dark:bg-vigne dark:text-white dark:hover:bg-[#3d6249]"
               >
                 <LogIn size={18} aria-hidden="true" />
                 Se connecter
